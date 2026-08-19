@@ -1,0 +1,281 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  }
+
+html {
+scroll-behavior: smooth;
+}
+
+body {
+background-color: #fff8f0;
+color: #333;
+}
+
+/* Navigation Bar */
+
+header {
+background-color: #7c2d12;
+padding: 20px 8%;
+}
+
+nav {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+color: white;
+font-size: 25px;
+}
+
+nav ul {
+display: flex;
+list-style: none;
+gap: 25px;
+}
+
+nav ul li a {
+color: white;
+text-decoration: none;
+font-size: 16px;
+}
+
+nav ul li a:hover {
+color: #fed7aa;
+}
+
+/* Home Section */
+
+.home {
+height: 80vh;
+display: flex;
+justify-content: center;
+align-items: center;
+
+text-align: center;
+
+background: linear-gradient(
+    rgba(0, 0, 0, 0.5),
+    rgba(0, 0, 0, 0.5)
+),
+url("https://images.unsplash.com/photo-1517248135467-4c7edcad34c4");
+
+background-size: cover;
+background-position: center;
+
+}
+
+.home-content {
+color: white;
+}
+
+.home-content h1 {
+font-size: 45px;
+margin-bottom: 20px;
+}
+
+.home-content p {
+font-size: 20px;
+margin-bottom: 30px;
+}
+
+.btn {
+display: inline-block;
+background-color: #ea580c;
+color: white;
+
+padding: 12px 25px;
+
+text-decoration: none;
+
+border-radius: 5px;
+}
+
+.btn:hover {
+background-color: #c2410c;
+}
+
+/* Common Section */
+
+section {
+padding: 70px 8%;
+}
+
+.section-title {
+text-align: center;
+font-size: 32px;
+margin-bottom: 40px;
+color: #7c2d12;
+
+}
+
+/* Menu */
+
+.menu-container {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 25px;
+}
+
+.food-card {
+width: 280px;
+background-color: white;
+padding: 25px;
+text-align: center;
+border-radius: 10px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+
+}
+
+.food-card:hover {
+transform: translateY(-5px);
+}
+
+.food-image {
+font-size: 70px;
+margin-bottom: 15px;
+
+}
+
+.food-card h3 {
+color: #7c2d12;
+margin-bottom: 10px;
+font-size: 22px;
+
+}
+
+.food-card p {
+line-height: 1.6;
+margin-bottom: 15px;
+
+}
+
+.food-card h4 {
+color: #ea580c;
+
+
+font-size: 20px;
+
+margin-bottom: 15px;
+
+}
+
+.food-card button {
+background-color: #7c2d12;
+
+
+color: white;
+
+border: none;
+
+padding: 10px 20px;
+
+border-radius: 5px;
+
+cursor: pointer;
+
+}
+
+.food-card button:hover {
+background-color: #ea580c;
+}
+
+/* About */
+
+.about {
+background-color: #ffedd5;
+
+text-align: center;
+
+
+}
+
+.about p {
+max-width: 750px;
+
+margin: auto;
+
+line-height: 1.8;
+
+font-size: 17px;
+
+
+}
+
+/* Contact */
+
+.contact {
+text-align: center;
+
+
+line-height: 2;
+
+font-size: 17px;
+
+}
+
+/* Footer */
+
+footer {
+background-color: #7c2d12;
+
+color: white;
+
+text-align: center;
+
+padding: 20px;
+
+
+}
+
+/* Responsive Design */
+
+@media (max-width: 700px) {
+
+nav {
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+nav ul {
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 15px;
+}
+
+.home-content h1 {
+    font-size: 32px;
+}
+
+.home-content p {
+    font-size: 17px;
+}
+
+}
+/* Back to Portfolio */
+.back-button {
+    text-align: center;
+    padding: 25px;
+}
+
+.back-button a {
+    display: inline-block;
+    background-color: #7c2d12;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.back-button a:hover {
+    background-color: #ea580c;
+}
